@@ -43,7 +43,13 @@ Agrogrid/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="1893" height="924" alt="1" src="https://github.com/user-attachments/assets/34157020-528c-4dec-b7c8-1cfa9243f068" />
+<img width="1764" height="919" alt="7" src="https://github.com/user-attachments/assets/627f7259-986c-4cef-a597-1080183b802b" />
+<img width="1548" height="669" alt="10" src="https://github.com/user-attachments/assets/6c5a0ba0-9129-472f-ba19-fe1b2689b249" />
+
+
+
+
 
 ## Instalación y ejecución local
 
